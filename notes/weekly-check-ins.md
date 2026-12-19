@@ -14,4 +14,4 @@ Copy the template for each week. Three lines is enough.
 ## Week 0 (baseline)
 - Done: 10 to 12 km in about 35 min on the riverside (~20 km/h).
 - Legs and body: no formal training yet; rides daily for commuting.
-- Notes: fixed gear, ratio unknown (assumed standard). Plan starts week of 2026-12-21.
+- Notes: fixed gear, ratio unknown (assumed standard). Plan is milestone-based, no start deadline.
